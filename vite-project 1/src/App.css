@@ -1,0 +1,19 @@
+/* Hebrew Font Support - must be first */
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap');
+
+/* Global App Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Assistant', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  direction: rtl;
+  background: #f5f5f5;
+}
+
+.app {
+  min-height: 100vh;
+}
